@@ -24,6 +24,7 @@ figure{position:relative}video,.shots img{display:block;width:100%;height:auto}
 .plate{margin-top:30px}.plate video{border:2.6px solid var(--ink);border-radius:var(--wobble);background:var(--paper)}.wide{margin-left:-34px;margin-right:-10px}
 figcaption{margin-top:12px;font-size:16px;line-height:1.5;color:var(--soft);max-width:66ch}
 .taped::before,.taped::after{content:"";position:absolute;z-index:1;width:118px;height:31px;background:rgb(240 228 178/.72);box-shadow:0 1px 3px rgb(0 0 0/.18);top:-15px}.taped::before{left:-28px;transform:rotate(-24deg)}.taped::after{right:-28px;transform:rotate(21deg)}
+.told figcaption b{display:block;color:var(--ink);font-size:20px;font-weight:780}.told figcaption{font-size:17px}
 .under{max-width:66ch;margin-top:20px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 20px;margin-top:40px}.cards p{padding:15px 18px 17px;background:#f4f1e6;border:1.8px solid var(--ink);border-radius:var(--wobble);font-size:16px;line-height:1.5}.cards b{display:block;margin-bottom:3px;font-size:18px;font-weight:780;color:var(--play)}
 .cards p:nth-child(3n+2){transform:rotate(.5deg)}.cards p:nth-child(3n){transform:rotate(-.45deg)}
